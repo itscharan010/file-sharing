@@ -5,6 +5,6 @@
 Store the name, size and upload time with SQLx.\
 Add size limits, input validation and proper error response.\
 Add expiring links, using a background Tokio task to delete old files.\
-Add user login.\
+Add user login.
 
 
